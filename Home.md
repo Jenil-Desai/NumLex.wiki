@@ -10,12 +10,12 @@ NumLex is a comprehensive Python package that includes various mathematical and 
 
 - [Installation](Installation) - How to install NumLex and get started.
 - [Modules Overview](Modules-Overview) - Detailed information on each module in NumLex.
-  - [Geometry (`geo.py`)](Geometry)
-  - [Arithmetic (`arith.py`)](Arithmetic)
-  - [Probability (`prob.py`)](Probability)
-  - [Statistics (`stats.py`)](Statistics)
-  - [String Operations (`str_ops.py`)](String-Operations)
-  - [Number Operations (`num_ops.py`)](Number-Operations)
+  - [Geometry (`geo.py`)](Modules-Overview#Geometry)
+  - [Arithmetic (`arith.py`)](Modules-Overview#Arithmetic)
+  - [Probability (`prob.py`)](Modules-Overview#Probability)
+  - [Statistics (`stats.py`)](Modules-Overview#Statistics)
+  - [String Operations (`str_ops.py`)](Modules-Overview#String-Operations)
+  - [Number Operations (`num_ops.py`)](Modules-Overview#Number-Operations)
 - [Usage Examples](Usage-Examples) - Examples and code snippets for using NumLex.
 - [Contribution Guidelines](Contribution-Guidelines) - How to contribute to the development of NumLex.
 - [FAQ](FAQ) - Frequently Asked Questions.
