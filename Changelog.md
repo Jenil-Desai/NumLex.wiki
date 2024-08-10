@@ -2,11 +2,41 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.0] - Developing Version
+
+### Added
+
+- **Conversion Module (`conv.py`)**:
+  - **Number System Conversions**:
+    - `bin_to_dec(binary)`: Convert binary to decimal.
+    - `dec_to_bin(decimal)`: Convert decimal to binary.
+    - `hex_to_dec(hex_val)`: Convert hexadecimal to decimal.
+    - `dec_to_hex(decimal)`: Convert decimal to hexadecimal.
+    - `oct_to_dec(octal)`: Convert octal to decimal.
+    - `dec_to_oct(decimal)`: Convert decimal to octal.
+  - **Temperature Conversions**:
+    - `cel_to_fahr(celsius)`: Convert Celsius to Fahrenheit.
+    - `fahr_to_cel(fahrenheit)`: Convert Fahrenheit to Celsius.
+    - `cel_to_kelv(celsius)`: Convert Celsius to Kelvin.
+    - `kelv_to_cel(kelvin)`: Convert Kelvin to Celsius.
+
+- **Geometry Module (`geo.py`)**:
+  - `area_parallelo(base, height)`: Calculate the area of a parallelogram.
+  - `area_trapezoid(a, b, height)`: Calculate the area of a trapezoid.
+
+- **Arithmetic Module (`arith.py`)**:
+  - `calc_gcd(a, b)`: Calculate the greatest common divisor.
+  - `calc_lcm(a, b)`: Calculate the least common multiple.
+
+- **Number Operations Module (`num_ops.py`)**:
+  - `is_prime(num)`: Check if a number is prime.
+  - `factorize_num(num)`: Return the prime factors of a number.
+
 ## [1.0.1 - 1.0.4] - 2024-09-09
 
-### Bugs Fixes
+### Bug Fixes
 
-- Fixed Import Error
+- Fixed Import Error.
 
 ## [1.0.0] - 2024-09-09
 
@@ -65,9 +95,9 @@ All notable changes to this project will be documented in this file.
 ### Added
 
 - Initial release with core functionality:
-  - Basic arithmetic operations
-  - Basic statistical functions
-  - String manipulation functions
+  - Basic arithmetic operations.
+  - Basic statistical functions.
+  - String manipulation functions.
 
 ## [0.0.1] - 2024-09-08
 
