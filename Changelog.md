@@ -2,35 +2,27 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.1.0] - Developing Version
+## [2.0.0] - 2024-09-30
 
-### Added
+### New Features
 
-- **Conversion Module (`conv.py`)**:
-  - **Number System Conversions**:
-    - `bin_to_dec(binary)`: Convert binary to decimal.
-    - `dec_to_bin(decimal)`: Convert decimal to binary.
-    - `hex_to_dec(hex_val)`: Convert hexadecimal to decimal.
-    - `dec_to_hex(decimal)`: Convert decimal to hexadecimal.
-    - `oct_to_dec(octal)`: Convert octal to decimal.
-    - `dec_to_oct(decimal)`: Convert decimal to octal.
-  - **Temperature Conversions**:
-    - `cel_to_fahr(celsius)`: Convert Celsius to Fahrenheit.
-    - `fahr_to_cel(fahrenheit)`: Convert Fahrenheit to Celsius.
-    - `cel_to_kelv(celsius)`: Convert Celsius to Kelvin.
-    - `kelv_to_cel(kelvin)`: Convert Kelvin to Celsius.
+- **Data Structure Module**
+  - **Simple Stack**: Implemented basic stack operations.
+  - **Simple Queue**: Added functionality for basic queue operations.
+  - **Circular Queue**: Introduced a circular queue implementation for more efficient memory usage.
 
-- **Geometry Module (`geo.py`)**:
-  - `area_parallelo(base, height)`: Calculate the area of a parallelogram.
-  - `area_trapezoid(a, b, height)`: Calculate the area of a trapezoid.
+- **Temperature Conversion Module**
+  - **Celsius → Fahrenheit**: Convert temperatures from Celsius to Fahrenheit.
+  - **Fahrenheit → Celsius**: Convert temperatures from Fahrenheit to Celsius.
+  - **Celsius → Kelvin**: Convert temperatures from Celsius to Kelvin.
+  - **Kelvin → Celsius**: Convert temperatures from Kelvin to Celsius.
+  - **Fahrenheit → Kelvin**: Convert temperatures from Fahrenheit to Kelvin.
+  - **Kelvin → Fahrenheit**: Convert temperatures from Kelvin to Fahrenheit.
 
-- **Arithmetic Module (`arith.py`)**:
-  - `calc_gcd(a, b)`: Calculate the greatest common divisor.
-  - `calc_lcm(a, b)`: Calculate the least common multiple.
+### Bug Fixes
 
-- **Number Operations Module (`num_ops.py`)**:
-  - `is_prime(num)`: Check if a number is prime.
-  - `factorize_num(num)`: Return the prime factors of a number.
+- **Modular Inversion Function**: Resolved issues with the modular inversion function to ensure accurate calculations.
+- **Math Modules Import Issue**: Fixed function import issues within the math modules to improve reliability and functionality.
 
 ## [1.0.1 - 1.0.4] - 2024-09-09
 
