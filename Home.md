@@ -16,6 +16,8 @@ NumLex is a comprehensive Python package that includes various mathematical and 
   - [Statistics (`stats.py`)](Modules-Overview#Statistics)
   - [String Operations (`str_ops.py`)](Modules-Overview#String-Operations)
   - [Number Operations (`num_ops.py`)](Modules-Overview#Number-Operations)
+  - [Data Structure (`data_struct.py`)](Modules-Overview#Data-Structure)
+  - [Temperature Conversion (temp_conv.py)](Modules-Overview#Temperature-Conversion)
 - [Usage Examples](Usage-Examples) - Examples and code snippets for using NumLex.
 - [Contribution Guidelines](Contribution-Guidelines) - How to contribute to the development of NumLex.
 - [FAQ](FAQ) - Frequently Asked Questions.
