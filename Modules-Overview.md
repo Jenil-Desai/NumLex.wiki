@@ -1,6 +1,6 @@
 # Modules Overview
 
-The **NumLex** Python package consists of several modules that provide a range of mathematical and string manipulation functions. This page provides an overview of each module and its available functions.
+The **NumLex** Python package consists of several modules that provide a range of mathematical, data structure, and temperature conversion functions. This page provides an overview of each module and its available functions.
 
 ## Modules
 
@@ -237,6 +237,110 @@ This module provides various functions for working with numbers.
   ```python
   from NumLex.num_ops import len_num
   length = len_num(number=1234)
+  ```
+
+### 7. Data Structure (`data_struct.py`)
+
+This module offers basic implementations for common data structures. Each function accepts a size parameter and returns an object that provides various methods for manipulating the data.
+
+- **Simple Stack**: Implements a stack data structure.
+  - **Add**: Pushes an item onto the stack.
+  - **Display**: Returns the current items in the stack.
+  - **Delete**: Removes the top item from the stack.
+  - **Update**: Replaces an item in the stack with a new item.
+  - **Count**: Returns the number of items in the stack.
+  - **Search**: Checks if an item exists in the stack.
+  - **Sort**: Sorts the items in the stack.
+  - **IsEmpty**: Checks if the stack is empty.
+  - **IsFull**: Checks if the stack is full.
+
+  ```python
+  from NumLex.m.data_struct import simp_stk
+  stack = simp_stk(size=5)
+  stack.add(item=10)
+  stack.display()
+  ```
+
+- **Simple Queue**: Implements a queue data structure.
+  - **Enqueue**: Adds an item to the end of the queue.
+  - **Display**: Returns the current items in the queue.
+  - **Dequeue**: Removes the front item from the queue.
+  - **Update**: Replaces an item in the queue with a new item.
+  - **Count**: Returns the number of items in the queue.
+  - **Peak**: Checks if an item exists in the queue.
+  - **Sort**: Sorts the items in the queue.
+  - **IsEmpty**: Checks if the queue is empty.
+  - **IsFull**: Checks if the queue is full.
+
+  ```python
+  from NumLex.m.data_struct import simp_que
+  queue = simp_que(size=5)
+  queue.Enqueue(item=20)
+  queue.display()
+  ```
+
+- **Circular Queue**: Implements a circular queue data structure.
+  - **Add**: Adds an item to the queue in a circular manner.
+  - **Display**: Returns the current items in the queue in order.
+  - **Delete**: Removes the front item from the queue.
+  - **Update**: Replaces an item in the queue with a new item.
+  - **Count**: Returns the number of items in the queue.
+  - **Search**: Checks if an item exists in the queue.
+  - **Sort**: Sorts the items in the queue.
+  - **IsEmpty**: Checks if the queue is empty.
+  - **IsFull**: Checks if the queue is full.
+
+  ```python
+  from NumLex.m.data_struct import circ_que
+  circ_queue = circ_que(size=5)
+  circ_queue.add(item=30)
+  circ_queue.display()
+  ```
+
+### 8. Temperature Conversion (`temp_conv.py`)
+
+This module includes functions for converting temperatures between different units.
+
+- **Celsius → Fahrenheit**: Converts a temperature from Celsius to Fahrenheit.
+
+  ```python
+  from NumLex.m.temp_conv import c_to_f
+  fahrenheit = c_to_f(celsius=25)
+  ```
+
+- **Fahrenheit → Celsius**: Converts a temperature from Fahrenheit to Celsius.
+
+  ```python
+  from NumLex.m.temp_conv import f_to_c
+  celsius = f_to_c(fahrenheit=77)
+  ```
+
+- **Celsius → Kelvin**: Converts a temperature from Celsius to Kelvin.
+
+  ```python
+  from NumLex.m.temp_conv import c_to_k
+  kelvin = c_to_k(celsius=25)
+  ```
+
+- **Kelvin → Celsius**: Converts a temperature from Kelvin to Celsius.
+
+  ```python
+  from NumLex.m.temp_conv import k_to_c
+  celsius = k_to_c(kelvin=298.15)
+  ```
+
+- **Fahrenheit → Kelvin**: Converts a temperature from Fahrenheit to Kelvin.
+
+  ```python
+  from NumLex.m.temp_conv import f_to_k
+  kelvin = f_to_k(fahrenheit=77)
+  ```
+
+- **Kelvin → Fahrenheit**: Converts a temperature from Kelvin to Fahrenheit.
+
+  ```python
+  from NumLex.m.temp_conv import k_to_f
+  fahrenheit = k_to_f(kelvin=298.15)
   ```
 
 ## Next Steps
